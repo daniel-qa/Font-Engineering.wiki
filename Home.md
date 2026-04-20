@@ -1,1 +1,21 @@
-Welcome to the Font-Engineering wiki!
+👉 字體 ≠ 語意判斷
+
+👉 多音字選擇一定在「字體之前」就決定好
+
+***
+
+先做「斷詞」再選音
+
+流程其實很像 NLP pipeline：
+
+```
+輸入文字
+↓
+斷詞（word segmentation）
+↓
+查詞典
+↓
+決定注音
+↓
+丟給字體渲染
+```
