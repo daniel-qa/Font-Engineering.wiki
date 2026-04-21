@@ -1,6 +1,14 @@
-核心技術：IVS (Ideographic Variation Sequence) + 特殊字型
+* **當您使用 IVS 時，儲存的不再是單一字元，而是一個 「變體序列」 (Variation Sequence)。**
 
+**Base Character** (基本字元)： 例如 U+548C (和)。
 
+**Variation Selector** **(變體選擇器，簡稱 VS)**： 例如 U+FE00 ~ U+FE0F (VS1-VS16)。
+
+IVS 結合： 在資料庫中，您儲存的就是 [Base] + [VS]。例如：和 + VS2。
+
+***
+
+* **核心技術：IVS (Ideographic Variation Sequence) + 特殊字型**
 css
 ```
 @font-face { 
