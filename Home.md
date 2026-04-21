@@ -1,5 +1,7 @@
 * [字嗨網](https://buttaiwan.github.io/bpmfvs/)
 
+* [候選字功能](https://github.com/daniel-qa/Font-Engineering/wiki/%E5%80%99%E9%81%B8%E5%AD%97%E5%8A%9F%E8%83%BD)
+
 * [IVS (Ideographic Variation Sequence) + 特殊字型](https://github.com/daniel-qa/Font-Engineering/wiki/IVS-(Ideographic-Variation-Sequence)---%E7%89%B9%E6%AE%8A%E5%AD%97%E5%9E%8B)
 
 * [源明流體](https://github.com/daniel-qa/Font-Engineering/wiki/%E6%BA%90%E6%98%8E%E6%B5%81%E9%AB%94)
