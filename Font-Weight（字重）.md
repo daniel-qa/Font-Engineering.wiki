@@ -30,7 +30,7 @@
 
 ### Width class
 
-同樣也是 OpenType 規格定義的，OS/2 table 裡的 **usWidthClass**：同樣也是 **OpenType** 規格定義的，OS/2 table 裡的 **usWidthClass**：
+同樣也是 **OpenType** 規格定義的，OS/2 table 裡的 **usWidthClass**：同樣也是 **OpenType** 規格定義的，OS/2 table 裡的 **usWidthClass**：
 
 | 數值 | 名稱               | 相對寬度   | 說明               |
 |------|--------------------|------------|--------------------|
