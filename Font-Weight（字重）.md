@@ -21,3 +21,15 @@
 | SB       | 600              | SemiBold    | 微粗           |
 | B        | 700              | Bold        | 粗體           |
 | H        | 800              | Heavy       | 特粗           |
+
+| 數值 | 名稱        | 說明           |
+|------|-------------|----------------|
+| 100  | Thin        | 極細           |
+| 200  | ExtraLight  | 非常細         |
+| 300  | Light       | 細             |
+| 400  | Regular     | 一般（預設）   |
+| 500  | Medium      | 中等           |
+| 600  | SemiBold    | 微粗           |
+| 700  | Bold        | 粗體           |
+| 800  | ExtraBold   | 很粗           |
+| 900  | Black/Heavy | 極粗           |
