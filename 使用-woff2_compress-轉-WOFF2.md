@@ -38,6 +38,14 @@ woff2_compress 源流明體.ttf
     font-display: swap; /* 字型載入時先顯示系統字型，避免文字閃爍 */
 }
 ```
+```
+/* 注音字型樣式 */
+.zhuyin-font,
+.zhuyin-font * {
+    font-family: 'BpmfGenRyuMin', "Microsoft JhengHei", "微軟正黑體", sans-serif !important;
+}
+```
+
 
 瀏覽器會這樣選：
 
