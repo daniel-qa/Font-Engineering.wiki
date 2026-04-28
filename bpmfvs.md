@@ -1,3 +1,21 @@
+```
+使用者貼入文章
+↓
+JS 查詢多音字詞典（phonic_table_Z.txt）
+↓
+自動猜測讀音（詞語比對）
+↓
+顯示候選讀音列表（下方選擇列）
+↓
+使用者點選正確讀音
+↓
+在漢字後插入對應的 IVS selector（U+E0100 起）
+↓
+字型（源流注音明體）渲染出「漢字＋注音」合體字形
+```
+
+***
+
 [bpmfvs](https://github.com/ButTaiwan/bpmfvs)
 
 **注音IVS字型規格 Bopomofo IVS Font Specification**
