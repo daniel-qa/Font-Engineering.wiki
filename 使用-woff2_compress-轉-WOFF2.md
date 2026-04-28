@@ -11,3 +11,14 @@
 sudo apt install woff2
 ```
 
+* 指令
+
+```
+woff2_compress 源流明體.ttf
+```
+
+📦 會輸出：
+
+```
+源流明體.woff2
+```
