@@ -14,4 +14,9 @@ https://github.com/ButTaiwan/genryu-font
 
 https://buttaiwan.github.io/bpmfvs/
 
-注音 IVS 規格這個規格借用 IVS 技術，在漢字後方加上「異體字選擇子」，去選擇不同的破音（讀音）。舉例來說，「會」字（U+6703）本身顯示預設讀音「ㄏㄨㄟˋ」，當後方跟著 U+E01E1 時則顯示「ㄎㄨㄞˋ」，跟著 U+E01E2 時顯示「ㄏㄨㄟˇ」。所有讀音都收錄在同一個字型檔裡。 [GitHub](https://github.com/ButTaiwan/bpmfvs)
+注音 IVS 規格這個規格借用 IVS 技術，在漢字後方加上「異體字選擇子」，去選擇不同的破音（讀音）。
+
+舉例來說，**「會」字（U+6703）本身顯示預設讀音「ㄏㄨㄟˋ」，當後方跟著 U+E01E1 時則顯示「ㄎㄨㄞˋ」，跟著 U+E01E2 時顯示「ㄏㄨㄟˇ」。**
+
+所有讀音都收錄在同一個字型檔裡。 [GitHub](https://github.com/ButTaiwan/bpmfvs)
+
