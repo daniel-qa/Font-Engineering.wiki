@@ -1,3 +1,5 @@
+### BPMFVS(Bopomofo IVS Font Specification, 注音 IVS 字型規格）
+
 **BPMFVS**
 
 它的重點不是 App，而是「讓注音可以在字型層級正確顯示破音、多音與變體字形」的一套標準 + 字型家族。
