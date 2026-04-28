@@ -13,7 +13,7 @@
 
 
 
-**BpmfGenRyuMin-R.ttf 源流明體，就是擁有部分的 OpenType 功能，但只侷限於 注音的排列
+**BpmfGenRyuMin-R.ttf 源流明體，就是擁有部分的 OpenType 功能，但只侷限於 注音的排列，
 這正是許多台灣開源字型（如源流明體、源石體等）的技術核心**
 ***
 
