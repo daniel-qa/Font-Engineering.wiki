@@ -1,4 +1,6 @@
+**Weight class 業界標準，定義在 OpenType / TrueType 規格裡。**
 
+由 **Microsoft + Adobe** 制定，寫在 **OpenType spec** 的 OS/2 table 中：
 
 | 縮寫 | 全名      | 大概重量感 |
 |------|-----------|------------|
