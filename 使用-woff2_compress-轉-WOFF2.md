@@ -11,8 +11,3 @@
 sudo apt install woff2
 ```
 
-* **Windows（比較多一步）**
-
-方法 1：用 WSL（推薦）
-
-sudo apt install woff2
