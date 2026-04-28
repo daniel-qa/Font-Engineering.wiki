@@ -27,3 +27,19 @@
 | 700  | Bold        | 粗體           |
 | 800  | ExtraBold   | 很粗           |
 | 900  | Black/Heavy | 極粗           |
+
+### Width class
+
+同樣也是 OpenType 規格定義的，OS/2 table 裡的 **usWidthClass**：同樣也是 **OpenType** 規格定義的，OS/2 table 裡的 **usWidthClass**：
+
+| 數值 | 名稱               | 相對寬度   | 說明               |
+|------|--------------------|------------|--------------------|
+| 1    | Ultra-Condensed    | 50%        | 極度壓縮字寬       |
+| 2    | Extra-Condensed    | 62.5%      | 非常壓縮           |
+| 3    | Condensed          | 75%        | 壓縮字寬           |
+| 4    | Semi-Condensed     | 87.5%      | 微壓縮             |
+| 5    | Medium (Normal)    | 100%       | 標準字寬（預設）   |
+| 6    | Semi-Expanded      | 112.5%     | 微展開             |
+| 7    | Expanded           | 125%       | 展開字寬           |
+| 8    | Extra-Expanded     | 150%       | 大幅展開           |
+| 9    | Ultra-Expanded     | 200%       | 極度展開           |
