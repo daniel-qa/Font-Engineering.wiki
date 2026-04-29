@@ -116,7 +116,7 @@ IVS（變體控制）
 OpenType feature
 特殊字型 mapping
 ```
-6. 一句話總結
+### 6. 一句話總結
 
 👉 Unicode：
 
