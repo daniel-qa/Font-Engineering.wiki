@@ -77,4 +77,4 @@ U+XXXX + U+FE00
 ```
 這叫：
 
-👉** IVS（Ideographic Variation Sequence）**
+👉 **IVS（Ideographic Variation Sequence）**
