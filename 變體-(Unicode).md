@@ -61,3 +61,20 @@ Unicode 統一的是：
 這時候 Unicode 的做法是：
 
 👉 **用「變體選擇符（Variation Selector, VS）」來標記**
+
+### 3. 變體怎麼表示？
+
+用這種結構：
+
+```
+字 + Variation Selector
+```
+
+例如（概念）：
+
+```
+U+XXXX + U+FE00
+```
+這叫：
+
+👉** IVS（Ideographic Variation Sequence）**
