@@ -1,3 +1,5 @@
+* [Typography（排版 / 字體排印）](https://github.com/daniel-qa/Font-Engineering/wiki/Typography%EF%BC%88%E6%8E%92%E7%89%88---%E5%AD%97%E9%AB%94%E6%8E%92%E5%8D%B0%EF%BC%89)
+
 * [**WOFF2**](https://github.com/daniel-qa/Font-Engineering/wiki/WOFF2)
 
 * [**Font Weight（字重）**](https://github.com/daniel-qa/Font-Engineering/wiki/Font-Weight%EF%BC%88%E5%AD%97%E9%87%8D%EF%BC%89)
