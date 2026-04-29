@@ -116,3 +116,35 @@ IVS（變體控制）
 OpenType feature
 特殊字型 mapping
 ```
+6. 一句話總結
+
+👉 Unicode：
+
+「統一的是字的『身份』，不是字的『長相』」
+
+👉 變體（Variant）：
+
+「同一個字，可以有不同合法外觀」
+
+### 🔹 7. 給你一個工程師版本理解
+
+你可以這樣類比：
+
+```
+Unicode = ID（主鍵）
+Glyph = UI 顯示
+Variant = UI 的不同樣式
+```
+
+就像：
+
+userId = 123
+
+但 UI 可以：
+
+```
+Light theme
+Dark theme
+Compact mode
+```
+👉 資料沒變，呈現可以變
