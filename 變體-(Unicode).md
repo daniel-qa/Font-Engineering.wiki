@@ -78,3 +78,15 @@ U+XXXX + U+FE00
 這叫：
 
 👉 **IVS（Ideographic Variation Sequence）**
+
+### 4. 為什麼需要變體？
+
+因為 Unicode 面對一個現實問題：
+
+**❌ 不可能為「每種字形」都發一個 code point**
+
+**不然會爆炸（幾百萬字）**
+
+所以策略是：
+
+👉 **「語義用 Unicode，外觀用字型 or VS 控制」**
