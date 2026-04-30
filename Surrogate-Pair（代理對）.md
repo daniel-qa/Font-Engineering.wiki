@@ -7,6 +7,14 @@
 IVS   →  2 code units →  4 bytes
 ```
 
+```
+const s = "少\u{E0100}"
+ 
+s.length        // 3  （主碼 1 + IVS 2）
+s.charAt(0)     // "少"         index 0
+s.charAt(1)     // high surrogate  index 1  ┐ IVS
+s.charAt(2)     // low surrogate   index 2  ┘
+```
 
 ***
 
