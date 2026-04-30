@@ -1,3 +1,15 @@
+* **JavaScript 使用 UTF-16**
+
+**UTF-16 的 1 個 code unit = 2 bytes（16 bits）。**
+
+```
+"少"  →  1 code unit  →  2 bytes
+IVS   →  2 code units →  4 bytes
+```
+
+
+***
+
 在 Unicode 編碼系統中，Surrogate Pair（代理對） 是 UTF-16 用來表示「增補平面字元」（Supplementary Characters）的一種機制。
 
 **由於 UTF-16 最初設計時僅使用 16 位元（2 個位元組），這只能表示 $2^{16} = 65,536$ 個字元，也就是所謂的 基本多語言平面 (BMP, Basic Multilingual Plane)**。但隨著 Unicode 收錄的字元（如罕用漢字、表情符號 Emoji）**超過這個範圍，就必須使用「代理對」來擴充**。
