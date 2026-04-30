@@ -1,6 +1,14 @@
-用 IVS 做異體字選字
+**IVS (Ideographic Variation Sequence) **在 Unicode 中的定義，這套注音規格主要使用的是 **Variation Selectors Supplement（異體字選擇子補充區）** 的碼位。
 
-IVS (Ideographic Variation Sequence) 在 Unicode 中的定義，這套注音規格主要使用的是 **Variation Selectors Supplement（異體字選擇子補充區）** 的碼位。
+* 1. 異體字選擇子 (Variation Selectors)
+
+Unicode 定義了兩組主要的選擇子。在注音 IVS 規格中，主要使用 VS17 ~ VS32：
+
+區段名稱：**Variation Selectors Supplement**
+
+碼位範圍：**U+E0100 至 U+E01EF**
+
+注音規格具體使用：通常從 U+E01E1 (VS34) 開始往後編排不同的讀音。
 
 
 ***
