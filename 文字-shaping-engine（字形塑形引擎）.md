@@ -1,5 +1,8 @@
 文字 shaping engine（字形塑形引擎）
 
+負責把：
+
+**Unicode → glyph（字形）**
 
 ```
 code point
