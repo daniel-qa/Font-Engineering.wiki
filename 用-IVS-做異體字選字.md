@@ -1,5 +1,9 @@
 用 IVS 做異體字選字
 
+IVS (Ideographic Variation Sequence) 在 Unicode 中的定義，這套注音規格主要使用的是 **Variation Selectors Supplement（異體字選擇子補充區）** 的碼位。
+
+
+***
 
 
 * 注音字型 
