@@ -1,4 +1,4 @@
-**IVS (Ideographic Variation Sequence) **在 Unicode 中的定義，這套注音規格主要使用的是 **Variation Selectors Supplement（異體字選擇子補充區）** 的碼位。
+**IVS** (**Ideographic Variation Sequence**) 在 Unicode 中的定義，這套注音規格主要使用的是 **Variation Selectors Supplement（異體字選擇子補充區）** 的碼位。
 
 * 1 . 異體字選擇子 (Variation Selectors)
 
