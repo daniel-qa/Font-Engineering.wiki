@@ -18,6 +18,16 @@ Unicode 定義了兩組主要的選擇子。在注音 IVS 規格中，主要使�
 | VS35       | U+E01E2      | 第二個破音（如「會」的 ㄏㄨㄟˇ） |
 | VS36       | U+E01E3      | 第三個破音，以此類推 |
 
+**Unicode 標準中，U+E0100 之後的這組碼位（屬於 第 14 平面 / Plane 14）專門用於：**
+
+**IVS (Ideographic Variation Sequence)：用於漢字異體字。**
+
+**SVS (Standardized Variation Sequence)：用於標準化變體（如數學符號、繪文字）。**
+
+「字嗨網」與源流明體這套系統，是「借用」了 **VS17 ~ VS256 的擴展能力**，將其對應到**字型內部的 GSUB (Glyph Substitution) 表**。
+
+**當渲染引擎偵測到 漢字 + U+E01Ex 時，它不會把 VS 顯示出來，而是去字型庫抓取對應的注音 glyph。**
+
 ***
 
 
