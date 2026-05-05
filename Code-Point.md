@@ -1,1 +1,1 @@
-Code Point
+**code point = Unicode 中一個字元的編號（同時也是那個字元的抽象定義）**
