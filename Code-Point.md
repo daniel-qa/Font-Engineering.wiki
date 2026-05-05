@@ -17,3 +17,19 @@
 ❌ substring 可能切壞
 ✅ 要用 grapheme-aware 處理
 ```
+
+* **為什麼叫「抽象（abstract）」？**
+
+因為 code point 只代表「概念上的字元」，不包含任何實際長相或呈現方式。
+
+🎯 先看一個核心分層（很重要）
+
+Unicode 把「一個字」拆成三層：
+
+```
+code point（抽象字元）
+↓
+glyph（字型圖形）
+↓
+rendered text（畫面顯示）
+```
