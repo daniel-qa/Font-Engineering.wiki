@@ -42,3 +42,5 @@ rendered text（畫面顯示）
 | 風格        | 粗 / 細 / 圓 / 方等視覺表現層的差異               |
 | Rendering | 由 OS / GPU / browser 負責的繪製方式（不影響字本質） |
 | 變體        | IVS / ligature / GSUB 等字形替換機制        |
+
+**叫「抽象」是因為 code point 只定義「是什麼字」，不定義「長什麼樣」**
