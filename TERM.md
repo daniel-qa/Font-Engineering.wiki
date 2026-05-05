@@ -1,5 +1,5 @@
 
-* [Code Point](https://github.com/daniel-qa/Font-Engineering/wiki/Code-Point)
+* [**Code Point**](https://github.com/daniel-qa/Font-Engineering/wiki/Code-Point)
 
 * [**Surrogate Pair（代理對）**](https://github.com/daniel-qa/Font-Engineering/wiki/Surrogate-Pair%EF%BC%88%E4%BB%A3%E7%90%86%E5%B0%8D%EF%BC%89)
 
