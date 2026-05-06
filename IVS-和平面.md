@@ -20,3 +20,10 @@
 |------------------------------|------------------------|-----------------|--------------------|
 | Variation Selectors          | U+FE00 ~ U+FE0F        | VS1 ~ VS16      | 一般變體選擇子     |
 | Variation Selectors Supplement | **U+E0100 ~ U+E01EF**      | VS17 ~ VS256    | **IVS 使用這段**       |
+
+
+* **平面的概念**
+
+U+E0100 在 第 14 補充平面（Plane 14，Supplementary Special-purpose Plane），這跟 VS 編號無關。
+
+**平面只是 Unicode 碼位空間的分區。**
