@@ -1,6 +1,8 @@
 https://github.com/ButTaiwan/bpmfvs
 
 
+* **源流明體的IVS 規則**
+
 | Selector | Glyph        | 對應             |
 | -------- | ------------ | -------------- |
 | 無        | 預設           | 第一讀音（ㄕㄠˇ）      |
