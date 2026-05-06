@@ -19,4 +19,4 @@
 | 段落                           | Code Point              | 編號            | 說明               |
 |------------------------------|------------------------|-----------------|--------------------|
 | Variation Selectors          | U+FE00 ~ U+FE0F        | VS1 ~ VS16      | 一般變體選擇子     |
-| Variation Selectors Supplement | U+E0100 ~ U+E01EF      | VS17 ~ VS256    | IVS 使用這段       |
+| Variation Selectors Supplement | **U+E0100 ~ U+E01EF**      | VS17 ~ VS256    | **IVS 使用這段**       |
