@@ -1,7 +1,7 @@
 
 * 命名規則 
 
-IVS 的 Variation Selectors Supplement 從 VS17 開始：
+**IVS 的 Variation Selectors Supplement 從 VS17 開始：**
 
 | 名稱  | Code Point | 計算方式 |
 |------|-----------|---------|
