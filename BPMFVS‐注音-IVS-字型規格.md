@@ -1,3 +1,20 @@
+https://github.com/ButTaiwan/bpmfvs
+
+裡面的 README 會說明 IVS selector 的範圍和對應規則。讓我直接抓來看：Searched the webSearched the web有官方文件，來自 GitHub 專案 ButTaiwan/bpmfvs。
+
+官方規格說明如下：
+
+這個規格借用 IVS 技術，在漢字後方加上「異體字選擇子」來選擇不同的讀音。例如「會」字本身顯示預設第一讀音「ㄏㄨㄟˋ」，當後方跟著 U+E01E1 時顯示第二讀音「ㄎㄨㄞˋ」，跟著 U+E01E2 時顯示第三讀音「ㄏㄨㄟˇ」，以此類推。 GitHub
+
+另外，U+E01E0 這個異體，可顯示為不帶注音符號（只有國字部分）。 
+
+所以官方規格是：
+
+Selector對應U+E01E0不帶注音（純國字）U+E01E1第二讀音U+E01E2第三讀音無 selector第一讀音（預設）
+
+
+***
+
 ### BPMFVS(Bopomofo IVS Font Specification, 注音 IVS 字型規格）
 
 **BPMFVS**
