@@ -1,5 +1,13 @@
 https://github.com/ButTaiwan/bpmfvs
 
+
+| Selector | Glyph        | 對應             |
+| -------- | ------------ | -------------- |
+| 無        | 預設           | 第一讀音（ㄕㄠˇ）      |
+| U+E01E0  | uni5C11.ss00 | 第一讀音（ㄕㄠˇ，明確指定） |
+| U+E01E1  | uni5C11.ss01 | 第二讀音（ㄕㄠˋ）      |
+
+
 裡面的 README 會說明 IVS selector 的範圍和對應規則。讓我直接抓來看：Searched the webSearched the web有官方文件，來自 GitHub 專案 ButTaiwan/bpmfvs。
 
 官方規格說明如下：
