@@ -1,3 +1,8 @@
+
+* 命名規則 
+
+IVS 的 Variation Selectors Supplement 從 VS17 開始：
+
 | 名稱  | Code Point | 計算方式 |
 |------|-----------|---------|
 | VS17 | U+E0100   | 第一個 IVS |
