@@ -3,6 +3,8 @@ https://github.com/ButTaiwan/bpmfvs
 
 * **源流明體的IVS 規則**
 
+**IVS 由 U+E01E0 開始**
+
 | Selector | Glyph        | 對應             |
 | -------- | ------------ | -------------- |
 | 無        | 預設           | 第一讀音（ㄕㄠˇ）      |
