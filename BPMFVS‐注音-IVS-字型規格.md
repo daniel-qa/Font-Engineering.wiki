@@ -3,13 +3,16 @@ https://github.com/ButTaiwan/bpmfvs
 
 * **源流明體的IVS 規則**
 
+**沒有 IVS，就是純國字，加了IVS，第一個，也是純國字**
+
 **IVS 由 U+E01E0 開始**
 
-| Selector | Glyph        | 對應             |
-| -------- | ------------ | -------------- |
-| 無        | 預設           | 第一讀音（ㄕㄠˇ）      |
-| U+E01E0  | uni5C11.ss00 | 第一讀音（ㄕㄠˇ，明確指定） |
-| U+E01E1  | uni5C11.ss01 | 第二讀音（ㄕㄠˋ）      |
+| Selector   | 對應        |
+| ---------- | --------- |
+| 無 selector | 第一讀音（預設）  |
+| U+E01E0    | 不帶注音（純國字） |
+| U+E01E1    | 第二讀音      |
+| U+E01E2    | 第三讀音      |
 
 
 裡面的 README 會說明 IVS selector 的範圍和對應規則。讓我直接抓來看：Searched the webSearched the web有官方文件，來自 GitHub 專案 ButTaiwan/bpmfvs。
