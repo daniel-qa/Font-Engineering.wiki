@@ -21,6 +21,7 @@ IVS (Ideographic Variation Sequence)
 
 Unicode 本來就允許：
 
+```
 字體變體
 
 地區字形
@@ -30,7 +31,7 @@ Unicode 本來就允許：
 異體字
 
 使用 IVS。
-
+```
 所以：
 
 **「用 IVS 做字形變體」**
