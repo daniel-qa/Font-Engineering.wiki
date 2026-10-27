@@ -1,3 +1,5 @@
+* [重編國語辭典修訂本](https://dict.revised.moe.edu.tw/search.jsp?md=1&word=%E6%98%9F%E6%98%9F)
+
 * [曉聲通 ToneOZ](https://toneoz.com/imez)
 
 * [字嗨網](https://buttaiwan.github.io/bpmfvs/)
