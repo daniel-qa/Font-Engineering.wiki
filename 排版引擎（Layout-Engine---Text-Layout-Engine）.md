@@ -21,3 +21,18 @@
 | **Blink** | **Chrome、Edge、Opera** |
 | **WebKit** | **Safari** |
 | **Gecko** | **Firefox** |
+
+
+* **3. 與 Ambiguous Width（模糊寬度）的關係**
+
+以 U+2019（’）為例：
+
+Unicode 將它定義為：
+
+```
+East Asian Width = Ambiguous (A)
+```
+
+當文字進入排版流程時，排版系統會根據相關的字元寬度規則及環境設定，決定如何處理這個字元的排版寬度。
+
+因此，同樣是 U+2019，在不同作業系統、字型或排版環境中，可能出現不同的視覺寬度或排版結果。
