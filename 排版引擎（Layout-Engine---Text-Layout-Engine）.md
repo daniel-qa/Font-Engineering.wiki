@@ -20,4 +20,4 @@
 | --- | --- |
 | **Blink** | **Chrome、Edge、Opera** |
 | **WebKit** | **Safari** |
-| Gecko | Firefox |
+| **Gecko** | **Firefox** |
