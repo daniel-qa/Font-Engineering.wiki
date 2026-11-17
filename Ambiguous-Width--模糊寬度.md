@@ -13,3 +13,13 @@
 | 半形 | Halfwidth (H) | 1 格 |
 | 模糊寬度 | Ambiguous (A) | 可能 1 格或 2 格 |
 | 中性 | Neutral (N) | 沒有特定東亞寬度 |
+
+
+* **2. 常見範例**
+
+| Unicode | 字元 | East Asian Width | 說明 |
+| --- | --- | --- | --- |
+| U+0027 | `'` | Narrow (Na) | 半形直撇號 |
+| U+2019 | `’` | Ambiguous (A) | 右單引號，模糊寬度 |
+| U+002C | `,` | Narrow (Na) | 半形逗號 |
+| U+FF0C | `，` | Fullwidth (F) | 全形逗號 |
