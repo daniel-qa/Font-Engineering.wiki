@@ -18,6 +18,6 @@
 
 | 排版引擎 | 使用環境 |
 | --- | --- |
-| Blink | Chrome、Edge、Opera |
-| WebKit | Safari |
+| **Blink** | **Chrome、Edge、Opera** |
+| **WebKit** | **Safari** |
 | Gecko | Firefox |
