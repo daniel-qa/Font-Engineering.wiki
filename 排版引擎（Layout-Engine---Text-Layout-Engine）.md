@@ -12,3 +12,12 @@
 | 文字換行（Line Breaking） | 判斷文字在什麼位置換行 |
 | 行高計算（Line Height） | 計算每一行文字的高度 |
 | 文字定位（Text Positioning） | 決定每個字元在畫面上的實際位置 |
+
+
+* **2. 常見的瀏覽器排版引擎**
+
+| 排版引擎 | 使用環境 |
+| --- | --- |
+| Blink | Chrome、Edge、Opera |
+| WebKit | Safari |
+| Gecko | Firefox |
